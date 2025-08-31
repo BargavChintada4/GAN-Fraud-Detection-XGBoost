@@ -6,14 +6,21 @@ This project demonstrates an effective approach to tackling extreme class imbala
 
 ## 🎯 Project Overview
 
-The dataset used contains credit card transactions from European cardholders in September 2013. It is highly imbalanced, with fraudulent transactions accounting for only **0.172%** of the total. Standard classifiers trained on this data tend to ignore the minority class, leading to poor fraud detection.
-
-This project implements a full end-to-end pipeline to address this challenge:
+Standard classifiers trained on imbalanced data tend to ignore the minority class, leading to poor fraud detection. This project implements a full end-to-end pipeline to address this challenge:
 1.  **Data Preprocessing:** Normalizing the 'Time' and 'Amount' features.
 2.  **Generative AI:** Building and training a GAN to learn the underlying distribution of the fraudulent transactions and generate realistic, synthetic fraud samples.
 3.  **Data Augmentation:** Combining the original training data with the GAN-generated data to create a balanced dataset.
 4.  **Model Training:** Training an XGBoost classifier on both the original (imbalanced) and the new (GAN-augmented) datasets.
 5.  **Evaluation:** Rigorously comparing the model's performance to demonstrate the effectiveness of the GAN-based approach.
+
+## 📊 Dataset Description
+
+The project utilizes the [Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) from Kaggle.
+
+* **Content:** The dataset contains credit card transactions from European cardholders that occurred over two days in September 2013.
+* **Features:** It contains 30 numerical features. Due to confidentiality, features `V1` through `V28` are principal components from a PCA transformation. The only original features are `Time` (seconds elapsed since the first transaction) and `Amount` (transaction value).
+* **Target:** The `Class` column is the response variable, taking a value of 1 in case of fraud and 0 otherwise.
+* **Key Challenge:** The dataset is highly imbalanced. Fraudulent transactions account for only **492 out of 284,807 transactions (0.172%)**.
 
 ## ✨ Key Results
 
