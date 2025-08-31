@@ -2,8 +2,6 @@
 
 This project demonstrates an effective approach to tackling extreme class imbalance in financial transaction data by using a **Generative Adversarial Network (GAN)** to synthesize new data for the minority class (fraudulent transactions). The newly augmented dataset is then used to train a high-performance **XGBoost** classifier.
 
-![credit card fraud detection](https://www.thesslstore.com/blog/wp-content/uploads/2022/09/credit-card-fraud-detection-methods-banner.jpg)
-
 ## 🎯 Project Overview
 
 Standard classifiers trained on imbalanced data tend to ignore the minority class, leading to poor fraud detection. This project implements a full end-to-end pipeline to address this challenge:
